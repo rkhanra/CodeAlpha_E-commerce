@@ -1,30 +1,64 @@
 <!DOCTYPE html>
 <html>
+
 <head>
-  <title>Product</title>
-  <link rel="stylesheet" href="style.css">
+  <title>Product - MyShop</title>
+  <!-- <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="product.css"> -->
+
+  <link rel="stylesheet" href="styles/style.css">
+<link rel="stylesheet" href="styles/product.css">
+
   <script src="script.js" defer></script>
 </head>
 
 <body>
 
-<nav class="navbar">
-  <h2 onclick="window.location='index.html'">MyShop</h2>
-  <div id="user"></div>
-</nav>
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <h2 onclick="window.location='index.html'">MyShop</h2>
+    <div id="user"></div>
+  </nav>
 
-<div class="product-detail">
-  <img id="image" width="300">
+  <!-- PRODUCT SECTION -->
+  <div class="product-container">
 
-  <div>
-    <h1 id="name"></h1>
-    <p id="desc"></p>
-    <p id="price"></p>
-    <p id="extra"></p>
+    <div class="product-card">
 
-    <button onclick="addToCart()">Add to Cart</button>
+      <!-- IMAGE -->
+      <div class="product-image">
+        <img id="image" alt="product image">
+      </div>
+
+      <!-- DETAILS -->
+      <div class="product-info">
+
+        <h1 id="name">Loading...</h1>
+
+        <p class="desc" id="desc"></p>
+
+        <div class="price-box">
+          <p id="price"></p>
+        </div>
+
+        <div class="extra-info" id="extra"></div>
+
+        <button onclick="addToCart()">🛒 Add to Cart</button>
+
+      </div>
+
+    </div>
+
   </div>
-</div>
+
 
 </body>
+
+<script>
+  window.addEventListener("DOMContentLoaded", () => {
+    if (typeof showUser === "function") showUser();
+    if (typeof loadProductDetail === "function") loadProductDetail();
+  });
+</script>
+
 </html>

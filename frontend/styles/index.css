@@ -1,0 +1,45 @@
+.filter-bar {
+  padding: 20px;
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+.filter-bar select,
+.filter-bar input {
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  min-width: 220px;
+}
+#products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 22px;
+  padding: 20px;
+}
+.card {
+  background: rgba(19, 25, 33, 0.92);
+  padding: 15px;
+  border-radius: 18px;
+  text-align: center;
+}
+.card img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+.card h3 {
+  color: #f0c14b;
+  margin: 10px 0;
+}
+.card button {
+  width: 100%;
+  padding: 11px;
+  border: none;
+  border-radius: 10px;
+  background: #007185;
+  color: #fff;
+  cursor: pointer;
+}

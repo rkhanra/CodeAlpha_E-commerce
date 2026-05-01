@@ -1,0 +1,1300 @@
+[{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f49f"
+  },
+  "name": "4K Ultra HD Monitor",
+  "price": 24999,
+  "description": "27-inch IPS display with HDR support.",
+  "image": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=500&q=80",
+  "category": "Electronics",
+  "rating": 4.7,
+  "stock": 10,
+  "discount": 15
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4a0"
+  },
+  "name": "Mechanical Keyboard",
+  "price": 3499,
+  "description": "Tactile blue switches with RGB lighting.",
+  "image": "https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?w=500&q=80",
+  "category": "Electronics",
+  "rating": 4.6,
+  "stock": 25,
+  "discount": 10
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4a1"
+  },
+  "name": "Webcam 1080p",
+  "price": 2199,
+  "description": "High-def camera for streaming and calls.",
+  "image": "https://retinapix.com/cdn/shop/files/Insta360_Link_2C_4K_AI_Webcam_Black_1.jpg?v=1775480051&width=500",
+  "category": "Electronics",
+  "rating": 4.2,
+  "stock": 30,
+  "discount": 5
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4a2"
+  },
+  "name": "External SSD 1TB",
+  "price": 8999,
+  "description": "High-speed portable storage drive.",
+  "image": "https://images.unsplash.com/photo-1618410320928-25228d811631?w=500&q=80",
+  "category": "Electronics",
+  "rating": 4.8,
+  "stock": 12,
+  "discount": 12
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4a3"
+  },
+  "name": "Noise Cancelling Earbuds",
+  "price": 5999,
+  "description": "True wireless earbuds with ANC.",
+  "image": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=500&q=80",
+  "category": "Electronics",
+  "rating": 4.5,
+  "stock": 18,
+  "discount": 20
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4a4"
+  },
+  "name": "Smart Home Hub",
+  "price": 4499,
+  "description": "Voice-activated assistant for your home.",
+  "image": "https://images.unsplash.com/photo-1752262167753-37a0ec83f614?q=80&w=500",
+  "category": "Electronics",
+  "rating": 4.3,
+  "stock": 15,
+  "discount": 8
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4a5"
+  },
+  "name": "Graphic Tablet",
+  "price": 6999,
+  "description": "Digital drawing pad for artists.",
+  "image": "https://plus.unsplash.com/premium_photo-1661284904414-b3ba566ac585?q=80&w=500",
+  "category": "Electronics",
+  "rating": 4.6,
+  "stock": 9,
+  "discount": 10
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4a6"
+  },
+  "name": "Wi-Fi 6 Router",
+  "price": 3999,
+  "description": "Next-gen speed for multiple devices.",
+  "image": "https://images.unsplash.com/photo-1544197150-b99a580bb7a8?w=500&q=80",
+  "category": "Electronics",
+  "rating": 4.4,
+  "stock": 22,
+  "discount": 15
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4a7"
+  },
+  "name": "Power Bank 20000mAh",
+  "price": 1999,
+  "description": "Fast charging portable power supply.",
+  "image": "https://t4.ftcdn.net/jpg/05/76/24/53/360_F_576245349_wlPpFyjv7s99mUdmnEx1lQC5dzse2Vp0.webp",
+  "category": "Electronics",
+  "rating": 4.5,
+  "stock": 40,
+  "discount": 5
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4a8"
+  },
+  "name": "Streaming Stick 4K",
+  "price": 2999,
+  "description": "Turn any TV into a smart TV.",
+  "image": "https://rukminim2.flixcart.com/image/1600/2140/l4ssfww0/selector-box/4/m/b/chromecast-with-tv-4k-google-original-imagfmbzx3tntuq3.jpeg?q=60",
+  "category": "Electronics",
+  "rating": 4.7,
+  "stock": 25,
+  "discount": 10
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4a9"
+  },
+  "name": "Action Camera",
+  "price": 12999,
+  "description": "Waterproof camera for adventure sports.",
+  "image": "https://images.unsplash.com/photo-1510127034890-ba27508e9f1c?w=500&q=80",
+  "category": "Electronics",
+  "rating": 4.3,
+  "stock": 7,
+  "discount": 18
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4aa"
+  },
+  "name": "VR Headset",
+  "price": 29999,
+  "description": "Standalone virtual reality gaming system.",
+  "image": "https://images.unsplash.com/photo-1622979135225-d2ba269cf1ac?w=500&q=80",
+  "category": "Electronics",
+  "rating": 4.8,
+  "stock": 5,
+  "discount": 5
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4ab"
+  },
+  "name": "Microphone Condenser",
+  "price": 4299,
+  "description": "Professional mic for podcasting.",
+  "image": "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?w=500&q=80",
+  "category": "Electronics",
+  "rating": 4.4,
+  "stock": 14,
+  "discount": 12
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4ac"
+  },
+  "name": "Fitness Tracker Band",
+  "price": 1499,
+  "description": "Lightweight activity and sleep tracker.",
+  "image": "https://images.unsplash.com/photo-1510017803434-a899398421b3?w=500&q=80",
+  "category": "Electronics",
+  "rating": 4.1,
+  "stock": 50,
+  "discount": 10
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4ad"
+  },
+  "name": "Smart Light Bulb Pack",
+  "price": 1299,
+  "description": "Multi-color WiFi controlled LEDs.",
+  "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTYSkOfC5QtsnpVnM-9Z1MKydjmuLHd95l1mMf4zCgFiFW16aX7yL3G06Ra1X9uzaw9h24MjvyRKv0nKC4YKvAj4HWphvJai71wrZhPVo7pX3Pc8PSag1AsFh0",
+  "category": "Electronics",
+  "rating": 4.5,
+  "stock": 35,
+  "discount": 25
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4ae"
+  },
+  "name": "Portable Projector",
+  "price": 15999,
+  "description": "Mini projector for home cinema.",
+  "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQu1cCzGG27Zhr6XanXnF-GJZBCsnTbDW9YdXQ0ZkMpANEnRQojks5XXd2kAh2blW4h__ehSl2h03LQAh6cyBRVoC_R5VNqzbA2pykmlzkCtl6FZYM2UBVglzY",
+  "category": "Electronics",
+  "rating": 4.2,
+  "stock": 6,
+  "discount": 15
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4af"
+  },
+  "name": "USB-C Hub",
+  "price": 1899,
+  "description": "7-in-1 multi-port adapter.",
+  "image": "https://images.unsplash.com/photo-1625842268584-8f3296236761?w=500&q=80",
+  "category": "Electronics",
+  "rating": 4.4,
+  "stock": 28,
+  "discount": 8
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4b0"
+  },
+  "name": "Digital Photo Frame",
+  "price": 5499,
+  "description": "Wi-Fi enabled display for pictures.",
+  "image": "https://plus.unsplash.com/premium_photo-1681665163448-e90669284d1f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8ZnJhbWV8ZW58MHx8MHx8fDA%3D",
+  "category": "Electronics",
+  "rating": 4,
+  "stock": 11,
+  "discount": 10
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4b1"
+  },
+  "name": "Electric Shaver",
+  "price": 2799,
+  "description": "Rechargeable waterproof groomer.",
+  "image": "https://images.unsplash.com/photo-1621607512214-68297480165e?w=500&q=80",
+  "category": "Electronics",
+  "rating": 4.5,
+  "stock": 19,
+  "discount": 20
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4b2"
+  },
+  "name": "Laptop Cooling Pad",
+  "price": 1199,
+  "description": "Dual fan stand for gaming laptops.",
+  "image": "https://plus.unsplash.com/premium_photo-1721133230729-f76c4b036a58?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8Y29tcHV0ZXIlMjBmYW58ZW58MHx8MHx8fDA%3D",
+  "category": "Electronics",
+  "rating": 4.3,
+  "stock": 20,
+  "discount": 5
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4b3"
+  },
+  "name": "Leather Wallet",
+  "price": 1299,
+  "description": "Genuine brown bifold leather wallet.",
+  "image": "https://images.unsplash.com/photo-1627123424574-724758594e93?w=500&q=80",
+  "category": "Fashion",
+  "rating": 4.6,
+  "stock": 40,
+  "discount": 10
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4b4"
+  },
+  "name": "Aviator Sunglasses",
+  "price": 1599,
+  "description": "Classic metal frame UV protection.",
+  "image": "https://images.unsplash.com/photo-1473496169904-658ba7c44d8a?w=500&q=80",
+  "category": "Fashion",
+  "rating": 4.4,
+  "stock": 25,
+  "discount": 15
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4b5"
+  },
+  "name": "Winter Puffer Jacket",
+  "price": 4599,
+  "description": "Heavy insulation for extreme cold.",
+  "image": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?w=500&q=80",
+  "category": "Fashion",
+  "rating": 4.8,
+  "stock": 12,
+  "discount": 20
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4b6"
+  },
+  "name": "Running Shorts",
+  "price": 899,
+  "description": "Breathable fabric with inner lining.",
+  "image": "https://images.unsplash.com/photo-1591195853828-11db59a44f6b?w=500&q=80",
+  "category": "Fashion",
+  "rating": 4.3,
+  "stock": 35,
+  "discount": 5
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4b7"
+  },
+  "name": "Formal White Shirt",
+  "price": 1499,
+  "description": "Slim fit cotton formal wear.",
+  "image": "https://images.unsplash.com/photo-1620012253295-c15cc3e65df4?w=500&q=80",
+  "category": "Fashion",
+  "rating": 4.5,
+  "stock": 22,
+  "discount": 10
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4b8"
+  },
+  "name": "Floral Maxi Dress",
+  "price": 2199,
+  "description": "Flowy summer dress for women.",
+  "image": "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?w=500&q=80",
+  "category": "Fashion",
+  "rating": 4.7,
+  "stock": 18,
+  "discount": 12
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4b9"
+  },
+  "name": "Canvas Backpack",
+  "price": 1799,
+  "description": "Durable vintage style rucksack.",
+  "image": "https://plus.unsplash.com/premium_photo-1723649902734-60ec42167731?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+  "category": "Fashion",
+  "rating": 4.4,
+  "stock": 20,
+  "discount": 8
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4ba"
+  },
+  "name": "Woolen Scarf",
+  "price": 699,
+  "description": "Soft knitted neck warmer.",
+  "image": "https://images.unsplash.com/photo-1520903920243-00d872a2d1c9?w=500&q=80",
+  "category": "Fashion",
+  "rating": 4.2,
+  "stock": 50,
+  "discount": 5
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4bb"
+  },
+  "name": "Suede Loafers",
+  "price": 3299,
+  "description": "Premium slip-on party shoes.",
+  "image": "https://images.unsplash.com/photo-1531310197839-ccf54634509e?w=500&q=80",
+  "category": "Fashion",
+  "rating": 4.6,
+  "stock": 9,
+  "discount": 15
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4bc"
+  },
+  "name": "Cargo Pants",
+  "price": 1999,
+  "description": "Multi-pocket rugged utility pants.",
+  "image": "https://images.unsplash.com/photo-1517445312882-bc9910d016b7?w=500&q=80",
+  "category": "Fashion",
+  "rating": 4.3,
+  "stock": 28,
+  "discount": 10
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4bd"
+  },
+  "name": "Silver Necklace",
+  "price": 2499,
+  "description": "Sterling silver minimalist chain.",
+  "image": "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=500&q=80",
+  "category": "Fashion",
+  "rating": 4.7,
+  "stock": 15,
+  "discount": 10
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4be"
+  },
+  "name": "Yoga Leggings",
+  "price": 1299,
+  "description": "High-waist stretchable activewear.",
+  "image": "https://plus.unsplash.com/premium_photo-1663047487227-0f3cd88ed8aa?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8eW9nYSUyMHBhbnRzfGVufDB8fDB8fHww",
+  "category": "Fashion",
+  "rating": 4.5,
+  "stock": 30,
+  "discount": 20
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4bf"
+  },
+  "name": "Baseball Cap",
+  "price": 599,
+  "description": "Adjustable cotton sports cap.",
+  "image": "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=500&q=80",
+  "category": "Fashion",
+  "rating": 4.1,
+  "stock": 45,
+  "discount": 5
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4c0"
+  },
+  "name": "Silk Tie Set",
+  "price": 999,
+  "description": "Luxury tie with matching cufflinks.",
+  "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTAMeKXLwxUVhchVT0K_-g3gNOl4Fdd9y_6eHPNa5r4CLnMuqnSs15-viRaPKfgzhwTQwDGNYTQuQ4IgiuvQfCehY9lGsB7cF-AxwRIIJqmj3gCmFRvU9Tv1cg",
+  "category": "Fashion",
+  "rating": 4.6,
+  "stock": 12,
+  "discount": 25
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4c1"
+  },
+  "name": "Ankle Boots",
+  "price": 3899,
+  "description": "Leather boots with block heels.",
+  "image": "https://plus.unsplash.com/premium_photo-1729788891863-0d9b6f2b453b?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+  "category": "Fashion",
+  "rating": 4.4,
+  "stock": 10,
+  "discount": 15
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4c2"
+  },
+  "name": "Graphic Hoodie",
+  "price": 2299,
+  "description": "Oversized street-wear hoodie.",
+  "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=500&q=80",
+  "category": "Fashion",
+  "rating": 4.5,
+  "stock": 16,
+  "discount": 10
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4c3"
+  },
+  "name": "Polo T-Shirt",
+  "price": 1199,
+  "description": "Classic striped polo shirt.",
+  "image": "https://images.unsplash.com/photo-1581655353564-df123a1eb820?w=500&q=80",
+  "category": "Fashion",
+  "rating": 4.3,
+  "stock": 24,
+  "discount": 8
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4c4"
+  },
+  "name": "Wrist Watch (Analog)",
+  "price": 5499,
+  "description": "Stainless steel luxury watch.",
+  "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500&q=80",
+  "category": "Fashion",
+  "rating": 4.7,
+  "stock": 8,
+  "discount": 20
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4c5"
+  },
+  "name": "Straw Sun Hat",
+  "price": 799,
+  "description": "Wide brim beach hat for women.",
+  "image": "https://images.unsplash.com/photo-1514327605112-b887c0e61c0a?w=500&q=80",
+  "category": "Fashion",
+  "rating": 4,
+  "stock": 20,
+  "discount": 5
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4c6"
+  },
+  "name": "Denim Skirt",
+  "price": 1599,
+  "description": "Classic button-down denim skirt.",
+  "image": "https://images.unsplash.com/photo-1582142306909-195724d33ffc?w=500&q=80",
+  "category": "Fashion",
+  "rating": 4.2,
+  "stock": 15,
+  "discount": 10
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4c7"
+  },
+  "name": "Ergonomic Office Chair",
+  "price": 12999,
+  "description": "Mesh back with lumbar support.",
+  "image": "https://images.unsplash.com/photo-1612372606404-0ab33e7187ee?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8ZXJnb25vbWljJTIwY2hhaXJ8ZW58MHx8MHx8fDA%3D",
+  "category": "Furniture",
+  "rating": 4.8,
+  "stock": 10,
+  "discount": 15
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4c8"
+  },
+  "name": "Glass Coffee Table",
+  "description": "Tempered glass with steel frame.",
+  "price": 5499,
+  "image": "https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc?w=500&q=80",
+  "category": "Furniture",
+  "rating": 4.4,
+  "stock": 8,
+  "discount": 10
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4c9"
+  },
+  "name": "King Size Bed Frame",
+  "price": 28999,
+  "description": "Solid oak wood with upholstered headboard.",
+  "image": "https://plus.unsplash.com/premium_photo-1675616563084-63d1f129623d?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8a2luZyUyMHNpemUlMjBiZWR8ZW58MHx8MHx8fDA%3D",
+  "category": "Furniture",
+  "rating": 4.7,
+  "stock": 5,
+  "discount": 20
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4ca"
+  },
+  "name": "Floor Lamp",
+  "price": 2499,
+  "description": "Modern LED arc lamp.",
+  "image": "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?w=500&q=80",
+  "category": "Furniture",
+  "rating": 4.3,
+  "stock": 15,
+  "discount": 5
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4cb"
+  },
+  "name": "Bean Bag XL",
+  "price": 1999,
+  "description": "Comfortable lounge seating.",
+  "image": "https://images.unsplash.com/photo-1592078615290-033ee584e267?w=500&q=80",
+  "category": "Furniture",
+  "rating": 4.5,
+  "stock": 20,
+  "discount": 10
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4cc"
+  },
+  "name": "Dining Table Set",
+  "price": 34999,
+  "description": "6-seater wooden dining set.",
+  "image": "https://plus.unsplash.com/premium_photo-1675744019321-f90d6d719da7?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8ZGluaW5nJTIwdGFibGV8ZW58MHx8MHx8fDA%3D",
+  "category": "Furniture",
+  "rating": 4.6,
+  "stock": 3,
+  "discount": 12
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4cd"
+  },
+  "name": "Wall Mirror",
+  "price": 1499,
+  "description": "Large round decorative mirror.",
+  "image": "https://images.unsplash.com/photo-1618220179428-22790b461013?w=500&q=80",
+  "category": "Furniture",
+  "rating": 4.2,
+  "stock": 12,
+  "discount": 8
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4ce"
+  },
+  "name": "Shoe Rack",
+  "price": 2299,
+  "description": "4-tier metal storage rack.",
+  "image": "https://images.unsplash.com/photo-1595428774223-ef52624120d2?w=500&q=80",
+  "category": "Furniture",
+  "rating": 4.1,
+  "stock": 25,
+  "discount": 5
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4cf"
+  },
+  "name": "TV Stand Unit",
+  "price": 8999,
+  "description": "Minimalist unit for 55-inch TVs.",
+  "image": "https://images.unsplash.com/photo-1595428774223-ef52624120d2?w=500&q=80",
+  "category": "Furniture",
+  "rating": 4.5,
+  "stock": 7,
+  "discount": 10
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4d0"
+  },
+  "name": "Nightstand",
+  "price": 3999,
+  "description": "Bedside table with two drawers.",
+  "image": "https://images.unsplash.com/photo-1532372320572-cda25653a26d?w=500&q=80",
+  "category": "Furniture",
+  "rating": 4.4,
+  "stock": 18,
+  "discount": 15
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4d1"
+  },
+  "name": "Recliner Sofa",
+  "price": 18999,
+  "description": "Single-seater manual recliner.",
+  "image": "https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8cmVjbGluZXIlMjBzb2ZhfGVufDB8fDB8fHww",
+  "category": "Furniture",
+  "rating": 4.8,
+  "stock": 4,
+  "discount": 5
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4d2"
+  },
+  "name": "Ottoman Stool",
+  "price": 1299,
+  "description": "Velvet footstool with storage.",
+  "image": "https://images.unsplash.com/photo-1567016432779-094069958ea5?w=500&q=80",
+  "category": "Furniture",
+  "rating": 4.3,
+  "stock": 14,
+  "discount": 10
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4d3"
+  },
+  "name": "Study Desk for Kids",
+  "price": 4599,
+  "description": "Adjustable height desk and chair.",
+  "image": "https://plus.unsplash.com/premium_photo-1711051475117-f3a4d3ff6778?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OXx8c2Nob29sJTIwZGVza3xlbnwwfHwwfHx8MA%3D%3D",
+  "category": "Furniture",
+  "rating": 4.6,
+  "stock": 9,
+  "discount": 20
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4d4"
+  },
+  "name": "Closet Wardrobe",
+  "price": 14999,
+  "description": "3-door large storage wardrobe.",
+  "image": "https://images.unsplash.com/photo-1558997519-83ea9252edf8?w=500&q=80",
+  "category": "Furniture",
+  "rating": 4.2,
+  "stock": 6,
+  "discount": 10
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4d5"
+  },
+  "name": "Bar Stool Set",
+  "price": 5999,
+  "description": "Set of 2 swivel bar chairs.",
+  "image": "https://images.unsplash.com/photo-1503602642458-232111445657?w=500&q=80",
+  "category": "Furniture",
+  "rating": 4.4,
+  "stock": 11,
+  "discount": 8
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4d6"
+  },
+  "name": "Patio Chair Set",
+  "price": 7999,
+  "description": "Outdoor weather-resistant chairs.",
+  "image": "https://images.unsplash.com/photo-1533090161767-e6ffed986c88?w=500&q=80",
+  "category": "Furniture",
+  "rating": 4.5,
+  "stock": 5,
+  "discount": 15
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4d7"
+  },
+  "name": "Coat Rack",
+  "price": 1799,
+  "description": "Freestanding wooden coat hanger.",
+  "image": "https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8Y29hdCUyMHJhY2t8ZW58MHx8MHx8fDA%3D",
+  "category": "Furniture",
+  "rating": 4,
+  "stock": 20,
+  "discount": 5
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4d8"
+  },
+  "name": "Rocking Chair",
+  "price": 6499,
+  "description": "Classic wooden porch rocker.",
+  "image": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=500&q=80",
+  "category": "Furniture",
+  "rating": 4.7,
+  "stock": 3,
+  "discount": 10
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4d9"
+  },
+  "name": "Corner Shelf",
+  "price": 1199,
+  "description": "Floating shelves for room corners.",
+  "image": "https://images.unsplash.com/photo-1594620302200-9a762244a156?w=500&q=80",
+  "category": "Furniture",
+  "rating": 4.2,
+  "stock": 30,
+  "discount": 12
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4da"
+  },
+  "name": "Folding Screen Divider",
+  "price": 3299,
+  "description": "Bamboo room privacy divider.",
+  "image": "https://plus.unsplash.com/premium_photo-1683141094338-5855c6465903?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8cm9vbSUyMGRpdmlkZXJ8ZW58MHx8MHx8fDA%3D",
+  "category": "Furniture",
+  "rating": 4.1,
+  "stock": 8,
+  "discount": 5
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4db"
+  },
+  "name": "React for Beginners",
+  "price": 899,
+  "description": "Master React.js step by step.",
+  "image": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=500&q=80",
+  "category": "Books",
+  "rating": 4.9,
+  "stock": 25,
+  "discount": 10
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4dc"
+  },
+  "name": "Python Data Science",
+  "price": 1299,
+  "description": "Analyzing data with Pandas and NumPy.",
+  "image": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=500&q=80",
+  "category": "Books",
+  "rating": 4.7,
+  "stock": 20,
+  "discount": 15
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4dd"
+  },
+  "name": "Clean Code",
+  "price": 1599,
+  "description": "A handbook of agile craftsmanship.",
+  "image": "https://images.unsplash.com/photo-1516116216624-53e697fedbea?w=500&q=80",
+  "category": "Books",
+  "rating": 4.8,
+  "stock": 15,
+  "discount": 5
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4de"
+  },
+  "name": "Atomic Habits",
+  "price": 549,
+  "description": "Build good habits and break bad ones.",
+  "image": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=500&q=80",
+  "category": "Books",
+  "rating": 4.9,
+  "stock": 50,
+  "discount": 20
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4df"
+  },
+  "name": "The Great Gatsby",
+  "price": 299,
+  "description": "Classic literature by F. Scott Fitzgerald.",
+  "image": "https://plus.unsplash.com/premium_photo-1664392298829-a9b5327f1192?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8Z3JlYXQlMjBnYXRzYnl8ZW58MHx8MHx8fDA%3D",
+  "category": "Books",
+  "rating": 4.4,
+  "stock": 40,
+  "discount": 0
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4e0"
+  },
+  "name": "SQL Performance Tuning",
+  "price": 1199,
+  "description": "Optimize your database queries.",
+  "image": "https://images.unsplash.com/photo-1544383835-bda2bc66a55d?w=500&q=80",
+  "category": "Books",
+  "rating": 4.5,
+  "stock": 12,
+  "discount": 10
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4e1"
+  },
+  "name": "Cybersecurity Essentials",
+  "price": 999,
+  "description": "Introduction to network security.",
+  "image": "https://images.unsplash.com/photo-1550751827-4bd374c3f58b?w=500&q=80",
+  "category": "Books",
+  "rating": 4.3,
+  "stock": 18,
+  "discount": 8
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4e2"
+  },
+  "name": "Product Management 101",
+  "price": 749,
+  "description": "Guide to building great products.",
+  "image": "https://images.unsplash.com/photo-1531403009284-440f080d1e12?w=500&q=80",
+  "category": "Books",
+  "rating": 4.6,
+  "stock": 22,
+  "discount": 12
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4e3"
+  },
+  "name": "The Alchemist",
+  "price": 399,
+  "description": "A fable about following your dream.",
+  "image": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=500&q=80",
+  "category": "Books",
+  "rating": 4.7,
+  "stock": 35,
+  "discount": 5
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4e4"
+  },
+  "name": "Docker and Kubernetes",
+  "price": 1499,
+  "description": "Containerization for developers.",
+  "image": "https://images.unsplash.com/photo-1667372459510-55b5e2087cd0?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8a3ViZXJuZXRlc3xlbnwwfHwwfHx8MA%3D%3D",
+  "category": "Books",
+  "rating": 4.8,
+  "stock": 10,
+  "discount": 15
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4e5"
+  },
+  "name": "UI/UX Principles",
+  "price": 699,
+  "description": "Design user-friendly interfaces.",
+  "image": "https://images.unsplash.com/photo-1545235617-9465d2a55698?q=80&w=880&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+  "category": "Books",
+  "rating": 4.5,
+  "stock": 30,
+  "discount": 10
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4e6"
+  },
+  "name": "Machine Learning Intro",
+  "price": 1899,
+  "description": "Algorithms and math for ML.",
+  "image": "https://images.unsplash.com/photo-1515879218367-8466d910aaa4?w=500&q=80",
+  "category": "Books",
+  "rating": 4.7,
+  "stock": 8,
+  "discount": 20
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4e7"
+  },
+  "name": "1984 by George Orwell",
+  "price": 349,
+  "description": "Dystopian fiction classic.",
+  "image": "https://images.unsplash.com/photo-1474932430478-367dbb6832c1?w=500&q=80",
+  "category": "Books",
+  "rating": 4.8,
+  "stock": 25,
+  "discount": 5
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4e8"
+  },
+  "name": "Graphic Design Basics",
+  "price": 899,
+  "description": "Color theory and composition.",
+  "image": "https://images.unsplash.com/photo-1558655146-d09347e92766?w=500&q=80",
+  "category": "Books",
+  "rating": 4.4,
+  "stock": 14,
+  "discount": 10
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4e9"
+  },
+  "name": "Financial Intelligence",
+  "price": 649,
+  "description": "Understand business finance.",
+  "image": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=500&q=80",
+  "category": "Books",
+  "rating": 4.6,
+  "stock": 16,
+  "discount": 8
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4ea"
+  },
+  "name": "The Pragmatic Programmer",
+  "price": 1699,
+  "description": "Journey to mastery in coding.",
+  "image": "https://images.unsplash.com/photo-1504639725590-34d0984388bd?w=500&q=80",
+  "category": "Books",
+  "rating": 4.9,
+  "stock": 9,
+  "discount": 12
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4eb"
+  },
+  "name": "Meditations",
+  "price": 499,
+  "description": "Stoic philosophy by Marcus Aurelius.",
+  "image": "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?w=500&q=80",
+  "category": "Books",
+  "rating": 4.7,
+  "stock": 20,
+  "discount": 15
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4ec"
+  },
+  "name": "Game Development (Unity)",
+  "price": 1399,
+  "description": "Build 3D games from scratch.",
+  "image": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=500&q=80",
+  "category": "Books",
+  "rating": 4.5,
+  "stock": 11,
+  "discount": 10
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4ed"
+  },
+  "name": "Space & Time",
+  "price": 799,
+  "description": "Brief history of the universe.",
+  "image": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=500&q=80",
+  "category": "Books",
+  "rating": 4.6,
+  "stock": 15,
+  "discount": 5
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4ee"
+  },
+  "name": "Cooking Masterclass",
+  "price": 1199,
+  "description": "Professional recipes for home chefs.",
+  "image": "https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=500&q=80",
+  "category": "Books",
+  "rating": 4.3,
+  "stock": 13,
+  "discount": 20
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4ef"
+  },
+  "name": "Basketball",
+  "price": 1499,
+  "description": "Official size grip indoor/outdoor.",
+  "image": "https://images.unsplash.com/photo-1546519638-68e109498ffc?w=500&q=80",
+  "category": "Sports",
+  "rating": 4.6,
+  "stock": 20,
+  "discount": 10
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4f0"
+  },
+  "name": "Tennis Racket",
+  "price": 3999,
+  "description": "Lightweight carbon fiber frame.",
+  "image": "https://plus.unsplash.com/premium_photo-1666913667082-c1fecc45275d?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8dGVubmlzJTIwcmFja2V0fGVufDB8fDB8fHww",
+  "category": "Sports",
+  "rating": 4.5,
+  "stock": 12,
+  "discount": 15
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4f1"
+  },
+  "name": "Badminton Shuttlecocks",
+  "price": 799,
+  "description": "Pack of 12 premium feathers.",
+  "image": "https://images.unsplash.com/photo-1626721105368-a69248e93b32?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8YmFkbWludG9uJTIwc2h1dHRsZWNvY2t8ZW58MHx8MHx8fDA%3D",
+  "category": "Sports",
+  "rating": 4.3,
+  "stock": 40,
+  "discount": 5
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4f2"
+  },
+  "name": "Swimming Goggles",
+  "price": 599,
+  "description": "Anti-fog leakproof goggles.",
+  "image": "https://images.unsplash.com/photo-1559416523-140ddc3d238c?w=500&q=80",
+  "category": "Sports",
+  "rating": 4.4,
+  "stock": 30,
+  "discount": 10
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4f3"
+  },
+  "name": "Cycling Helmet",
+  "price": 2499,
+  "description": "Adjustable aerodynamic safety gear.",
+  "image": "https://plus.unsplash.com/premium_photo-1664356873743-7a9a98c2f6d1?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8YmlrZSUyMGhlbG1ldHxlbnwwfHwwfHx8MA%3D%3D",
+  "category": "Sports",
+  "rating": 4.7,
+  "stock": 15,
+  "discount": 12
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4f4"
+  },
+  "name": "Resistance Bands",
+  "price": 899,
+  "description": "Set of 5 elastic workout bands.",
+  "image": "https://images.unsplash.com/photo-1584827386916-b5351d3ba34b?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8cmVzaXN0YW5jZSUyMGJhbmRzfGVufDB8fDB8fHww",
+  "category": "Sports",
+  "rating": 4.6,
+  "stock": 50,
+  "discount": 20
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4f5"
+  },
+  "name": "Boxing Gloves",
+  "price": 2199,
+  "description": "Pro-grade sparring and bag gloves.",
+  "image": "https://images.unsplash.com/photo-1583473848882-f9a5bc7fd2ee?w=500&q=80",
+  "category": "Sports",
+  "rating": 4.5,
+  "stock": 18,
+  "discount": 8
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4f6"
+  },
+  "name": "Skateboard",
+  "price": 3299,
+  "description": "Maple wood deck for street tricks.",
+  "image": "https://images.unsplash.com/photo-1520106212299-d99c443e4568?w=500&q=80",
+  "category": "Sports",
+  "rating": 4.4,
+  "stock": 10,
+  "discount": 15
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4f7"
+  },
+  "name": "Table Tennis Set",
+  "price": 1599,
+  "description": "2 paddles and 3 balls set.",
+  "image": "https://plus.unsplash.com/premium_photo-1664304895381-e1231b4fd8e5?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8dGFibGUlMjB0ZW5uaXN8ZW58MHx8MHx8fDA%3D",
+  "category": "Sports",
+  "rating": 4.2,
+  "stock": 25,
+  "discount": 5
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4f8"
+  },
+  "name": "Pull-up Bar",
+  "price": 1899,
+  "description": "Doorway mountable gym bar.",
+  "image": "https://images.unsplash.com/photo-1571731956672-f2b94d7dd0cb?w=500&q=80",
+  "category": "Sports",
+  "rating": 4.3,
+  "stock": 14,
+  "discount": 10
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4f9"
+  },
+  "name": "Running Hydration Vest",
+  "price": 2799,
+  "description": "Lightweight vest for marathon runners.",
+  "image": "https://images.unsplash.com/photo-1596484552834-6a58f850e0a1?w=500&q=80",
+  "category": "Sports",
+  "rating": 4.6,
+  "stock": 9,
+  "discount": 12
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4fa"
+  },
+  "name": "Golf Club Set",
+  "price": 15999,
+  "description": "Beginner friendly 9-club set.",
+  "image": "https://images.unsplash.com/photo-1535131749006-b7f58c99034b?w=500&q=80",
+  "category": "Sports",
+  "rating": 4.7,
+  "stock": 5,
+  "discount": 10
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4fb"
+  },
+  "name": "Skipping Rope",
+  "price": 499,
+  "description": "High-speed adjustable jump rope.",
+  "image": "https://images.unsplash.com/photo-1544033527-b192daee1f5b?w=500&q=80",
+  "category": "Sports",
+  "rating": 4.5,
+  "stock": 60,
+  "discount": 25
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4fc"
+  },
+  "name": "Foam Roller",
+  "price": 999,
+  "description": "Muscle recovery and massage tool.",
+  "image": "https://plus.unsplash.com/premium_photo-1666736569451-121617facc47?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8Zm9hbSUyMHJvbGxlcnxlbnwwfHwwfHx8MA%3D%3D",
+  "category": "Sports",
+  "rating": 4.4,
+  "stock": 22,
+  "discount": 5
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4fd"
+  },
+  "name": "Dartboard",
+  "price": 1299,
+  "description": "Professional sisal dartboard.",
+  "image": "https://images.unsplash.com/photo-1704823822189-7a4cc1bc3fab?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Nnx8ZGFydGJvYXJkfGVufDB8fDB8fHww",
+  "category": "Sports",
+  "rating": 4.1,
+  "stock": 16,
+  "discount": 10
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4fe"
+  },
+  "name": "Hiking Poles",
+  "price": 2199,
+  "description": "Collapsible aluminum walking sticks.",
+  "image": "https://images.unsplash.com/photo-1623783593139-f4f36b7bbb2f?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8aGlraW5nJTIwcG9sZXN8ZW58MHx8MHx8fDA%3D",
+  "category": "Sports",
+  "rating": 4.6,
+  "stock": 13,
+  "discount": 15
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f4ff"
+  },
+  "name": "Punching Bag",
+  "price": 4599,
+  "description": "Heavy duty 4ft hanging bag.",
+  "image": "https://plus.unsplash.com/premium_photo-1661425413278-69480f3f4108?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8cHVuY2hpbmclMjBiYWd8ZW58MHx8MHx8fDA%3D",
+  "category": "Sports",
+  "rating": 4.7,
+  "stock": 7,
+  "discount": 20
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f500"
+  },
+  "name": "Stopwatch",
+  "price": 699,
+  "description": "Digital timer for sports coaching.",
+  "image": "https://images.unsplash.com/photo-1508962914676-134849a727f0?w=500&q=80",
+  "category": "Sports",
+  "rating": 4,
+  "stock": 35,
+  "discount": 5
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f501"
+  },
+  "name": "Weight Lifting Belt",
+  "price": 1499,
+  "description": "Leather support for heavy squats.",
+  "image": "https://images.unsplash.com/photo-1605296867304-46d5465a13f1?w=500&q=80",
+  "category": "Sports",
+  "rating": 4.5,
+  "stock": 19,
+  "discount": 10
+},
+{
+  "_id": {
+    "$oid": "69f2eedd94c1c66a6ee1f502"
+  },
+  "name": "Electric Air Pump",
+  "price": 2299,
+  "description": "Portable pump for all sports balls.",
+  "image": "https://plus.unsplash.com/premium_photo-1663054436935-23b24a1560bd?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTd8fGFpciUyMHB1bXB8ZW58MHx8MHx8fDA%3D",
+  "category": "Sports",
+  "rating": 4.4,
+  "stock": 20,
+  "discount": 8
+}]

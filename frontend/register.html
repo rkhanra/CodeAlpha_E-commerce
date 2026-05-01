@@ -1,17 +1,46 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
-  <title>Register</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Register - MyShop</title>
+
+  <!-- <link rel="stylesheet" href="login_register.css"> -->
+
+  <link rel="stylesheet" href="styles/style.css">
+<link rel="stylesheet" href="styles/auth.css">
+
   <script src="script.js" defer></script>
 </head>
+
 <body>
 
-<h2>Register</h2>
-<input id="name" placeholder="Name"><br><br>
-<input id="email" placeholder="Email"><br><br>
-<input id="password" type="password"><br><br>
+  <nav class="navbar">
+    <h2 onclick="window.location='index.html'">MyShop</h2>
 
-<button onclick="register()">Register</button>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="login.html">Login</a>
+      <a href="register.html">Register</a>
+    </div>
+  </nav>
+
+  <div class="register-container">
+    <div class="register-card">
+      <h1>Create Account</h1>
+
+      <input id="name" placeholder="Full Name">
+      <input id="email" placeholder="Email">
+      <input id="password" type="password" placeholder="Password">
+
+      <button onclick="register()">Register</button>
+
+      <p class="form-text">Already have account? <a href="login.html">Login</a></p>
+    </div>
+  </div>
 
 </body>
+
 </html>

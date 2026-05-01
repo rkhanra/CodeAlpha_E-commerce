@@ -1,50 +1,55 @@
 <!DOCTYPE html>
 <html>
+
 <head>
   <title>MyShop</title>
-  <link rel="stylesheet" href="style.css">
+  <!-- <link rel="stylesheet" href="style.css"> -->
+
+<link rel="stylesheet" href="styles/style.css">
+<link rel="stylesheet" href="styles/index.css">
+
   <script src="script.js" defer></script>
 </head>
 
 <body>
 
-<!-- NAVBAR -->
-<nav class="navbar">
-  <h2 onclick="window.location='index.html'">MyShop</h2>
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <h2 onclick="window.location='index.html'">MyShop</h2>
 
-  <div class="nav-links">
-    <a href="index.html">Home</a>
+    <div class="nav-links">
+      <!-- <a href="index.html">Home</a>
+    <a href="contact.html">Contact Us</a> -->
+    </div>
+
+    <!-- IMPORTANT: this must exist -->
+    <div id="user"></div>
+  </nav>
+
+  <!-- FILTER + SEARCH -->
+  <div style="padding:20px; display:flex; gap:15px; flex-wrap:wrap;">
+
+    <!-- CATEGORY FILTER -->
+    <select id="filter" onchange="filterProducts()">
+      <option value="all">All Categories</option>
+      <option value="Electronics">Electronics</option>
+      <option value="Fashion">Fashion</option>
+      <option value="Furniture">Furniture</option>
+      <option value="Books">Books</option>
+      <option value="Sports">Sports</option>
+    </select>
+
+    <!-- SEARCH -->
+    <input type="text" id="search" placeholder="Search products..." onkeyup="searchProducts()"
+      style="padding:8px; width:250px;">
+
   </div>
 
-  <div id="user"></div>
-</nav>
+  <h1 style="padding-left:20px;">Products</h1>
 
-<!-- FILTER + SEARCH -->
-<div style="padding:20px; display:flex; gap:15px; flex-wrap:wrap;">
-
-  <!-- CATEGORY FILTER -->
-  <select id="filter" onchange="filterProducts()">
-    <option value="all">All Categories</option>
-    <option value="Electronics">Electronics</option>
-    <option value="Fashion">Fashion</option>
-    <option value="Furniture">Furniture</option>
-  </select>
-
-  <!-- SEARCH -->
-  <input 
-    type="text" 
-    id="search" 
-    placeholder="Search products..."
-    onkeyup="searchProducts()"
-    style="padding:8px; width:250px;"
-  >
-
-</div>
-
-<h1 style="padding-left:20px;">Products</h1>
-
-<!-- PRODUCTS -->
-<div id="products"></div>
+  <!-- PRODUCTS -->
+  <div id="products"></div>
 
 </body>
+
 </html>

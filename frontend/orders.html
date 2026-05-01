@@ -1,19 +1,38 @@
+<!-- orders.html -->
 <!DOCTYPE html>
-<html>
+<html lang="en">
+
 <head>
-  <title>Orders</title>
-  <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Orders - MyShop</title>
+
+  <link rel="stylesheet" href="styles/style.css">
+  <link rel="stylesheet" href="styles/orders.css">
+
   <script src="script.js" defer></script>
 </head>
+
 <body>
 
-<nav class="navbar">
-  <h2>MyShop</h2>
-  <div id="user"></div>
-</nav>
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <h2 onclick="window.location='index.html'">MyShop</h2>
+    <div id="user"></div>
+  </nav>
 
-<h1>My Orders</h1>
-<div id="orders"></div>
+  <!-- PAGE -->
+  <main class="orders-page">
+    <div class="orders-wrapper">
+
+      <h1 class="page-title">My Orders</h1>
+      <p class="orders-subtitle">Track your recent purchases</p>
+
+      <div id="orders" class="orders-list"></div>
+
+    </div>
+  </main>
 
 </body>
+
 </html>

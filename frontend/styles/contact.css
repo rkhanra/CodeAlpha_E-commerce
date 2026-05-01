@@ -1,0 +1,42 @@
+.contact-container {
+  min-height: calc(100vh - 70px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 25px;
+}
+.contact-card {
+  width: 100%;
+  max-width: 520px;
+  background: rgba(19, 25, 33, 0.82);
+  padding: 40px 30px;
+  border-radius: 18px;
+  text-align: center;
+}
+.contact-card h1 {
+  color: #f0c14b;
+}
+.subtitle {
+  margin: 10px 0 25px;
+  color: #ddd;
+}
+.contact-card input,
+.contact-card textarea {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 10px;
+}
+.contact-card textarea {
+  height: 120px;
+  resize: none;
+}
+.contact-card button {
+  width: 100%;
+  padding: 14px;
+  background: #007185;
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+}
